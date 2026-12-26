@@ -1,0 +1,30 @@
+[
+  {
+    "id": "beginner",
+    "label": "Новачок",
+    "min": 0,
+    "max": 800,
+    "count": 120
+  },
+  {
+    "id": "intermediate",
+    "label": "Аматор",
+    "min": 800,
+    "max": 1300,
+    "count": 65
+  },
+  {
+    "id": "advanced",
+    "label": "Просунутий",
+    "min": 1300,
+    "max": 1700,
+    "count": 39
+  },
+  {
+    "id": "expert",
+    "label": "Експерт",
+    "min": 1700,
+    "max": null,
+    "count": 11
+  }
+]

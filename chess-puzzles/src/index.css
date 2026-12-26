@@ -1,0 +1,63 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Дизайн-токени (див. дизайн-кейс: розділ «Дизайн-система») */
+  --bg: #14171a;
+  --surface: #1d2227;
+  --surface-2: #262d33;
+  --line: #333b42;
+  --line-strong: #4a545c;
+  --text: #eef1f3;
+  --text-soft: #d5dbe0;
+  --text-muted: #a7b1b9;
+  --action: #4fae6a;
+  --action-hover: #5bbd77;
+  --on-action: #0b1a10;
+  --success: #6fcb89;
+  --success-bg: #15251b;
+  --error: #e8912d;
+  --error-text: #f0b35a;
+  --error-bg: #2a2118;
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overscroll-behavior-y: none;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+button,
+.level-card,
+.nav-item {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
